@@ -1,5 +1,9 @@
 # REC — LLM Evaluation Audit Pipeline
 
+[![Tests](https://github.com/lainbacground/rec/actions/workflows/tests.yml/badge.svg)](https://github.com/lainbacground/rec/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-238E8B.svg)](LICENSE)
+
 REC is a small, auditable Python pipeline for comparing human and AI evaluations
 of language-model responses. It validates structured evaluation data, measures
 evaluator agreement and bias, applies versioned operational rules, routes cases
@@ -10,6 +14,25 @@ The repository is a portfolio project built around synthetic, illustrative
 data. REC is an audit and evaluation tool—not an autonomous truth engine. Human
 judgment remains necessary for interpreting disagreements, resolving uncertain
 cases, and responding to confirmed failures.
+
+
+## Recruiter overview
+
+| What REC demonstrates | Evidence in the repository |
+|---|---|
+| LLM evaluation methodology | Explicit rubric, agreement metrics, bias analysis, and versioned decision rules |
+| Human-in-the-loop QA | Explainable FAIL-first inspection queue with readable trigger reasons |
+| Reproducible engineering | 80 automated tests, deterministic outputs, and GitHub Actions CI |
+| Reviewer-ready communication | Data dictionary, decision policy, evaluation rubric, CSV/Markdown reports, and static visuals |
+
+**60-second demo**
+
+```bash
+python -m pip install -r requirements.txt
+python scripts/run_sample_audit.py
+```
+
+The six-row synthetic fixture intentionally produces one `PASS`, two `HUMAN_REVIEW`, and three `FAIL` outcomes, placing five cases in the inspection queue. No external API, database, or paid service is required.
 
 ## Why this project exists
 
